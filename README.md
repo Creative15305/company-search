@@ -108,10 +108,10 @@ These automated tests cover `search.js` only. Browser functionality was tested m
 - Words of up to 3 letters have no typo tolerance, and company numbers have none at all.
 
 ## Live demo
-[ADD LIVE DEMO LINK]
+https://company-search-flame.vercel.app/?utm_source=chatgpt.com
 
 ## GitHub repository
-[ADD GITHUB REPOSITORY LINK]
+https://github.com/Creative15305/company-search?utm_source=chatgpt.com
 
 ## AI tools and their role
 Claude and ChatGPT were used during development. See [ai-chats/README.md](ai-chats/README.md) for what each contributed and what I did myself.
