@@ -1,0 +1,41 @@
+:root { --ink:#14263a; --muted:#566678; --paper:#f3f6f8; --card:#fff; --line:#d5dee6; --brand:#0b4f6c; --mark:#ffe38a; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:"IBM Plex Sans",system-ui,sans-serif; background:var(--paper); color:var(--ink); line-height:1.5; }
+.wrap { max-width:860px; margin:0 auto; padding:0 16px; }
+header { background:var(--brand); color:#fff; padding:40px 0 32px; }
+h1 { margin:0; font-size:2rem; }
+header p { margin:4px 0 20px; }
+input, select, button { font:inherit; border:1px solid var(--line); border-radius:6px; padding:10px 12px; background:var(--card); color:var(--ink); }
+#query { width:100%; font-size:1.15rem; padding:16px; }
+:focus-visible { outline:3px solid #f2a900; outline-offset:2px; }
+.filters { display:flex; flex-wrap:wrap; gap:12px; align-items:end; margin-top:20px; }
+label { display:grid; gap:4px; font-size:.85rem; color:var(--muted); }
+button { cursor:pointer; }
+#summary { color:var(--muted); }
+#results { list-style:none; padding:0; margin:0; background:var(--card); border-top:2px solid var(--ink); }
+#results li { padding:18px 16px; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+.top { display:flex; justify-content:space-between; gap:12px; align-items:start; }
+h2 { margin:24px 0 8px; font-size:1.1rem; }
+#results h2 { margin:0; }
+.status { flex:none; font-size:.8rem; font-weight:500; padding:2px 8px; border:1px solid; border-radius:4px; }
+.active { color:#17663a; } .amalgamated { color:#4b4291; } .strike-off { color:#a12622; } .under-liquidation { color:#8a5300; }
+.old, .why { margin:4px 0 0; font-size:.9rem; color:var(--muted); }
+dl { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:8px; margin:12px 0 0; }
+dt { font-size:.75rem; color:var(--muted); }
+dd { margin:0; font-size:.9rem; font-variant-numeric:tabular-nums; }
+mark { background:var(--mark); color:inherit; }
+#more { display:block; margin:20px auto; }
+#more[hidden] { display:none; }
+@media (max-width:600px) {
+  dl { grid-template-columns:1fr 1fr; }
+  .filters label { flex:1 1 100%; }
+  header { padding:24px 0; }
+}
+[hidden] { display:none !important; }
+search { display:block; margin-top:24px; }
+#query { display:block; margin-top:4px; }
+.filters > div { display:grid; gap:4px; }
+#empty h3 { margin-bottom:0; }
+header { padding:28px 0; }
+header p { margin-bottom:0; }
+@media (max-width:600px) { .filters > div { flex:1 1 100%; } }
