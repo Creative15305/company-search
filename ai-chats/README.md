@@ -41,12 +41,12 @@ I used Claude and ChatGPT as AI-assisted development tools for development, code
 ### Claude
 | Transcript filename | Conversation title / purpose | Share link |
 |---|---|---|
-| `claude/claude-company-search.md` (still to be added) | Company Search – Development and Implementation | https://claude.ai/share/636ba3ae-d9eb-43a6-a650-694a5ffe17ad |
+| `claude/claude-company-search.md` | Company Search – Development and Implementation | https://claude.ai/share/636ba3ae-d9eb-43a6-a650-694a5ffe17ad |
 
 ### ChatGPT
 | Transcript filename | Conversation title / purpose | Share link |
 |---|---|---|
-| `chatgpt/chatgpt-company-search.md` (still to be added) | Company Search – Code Review, Testing and Development Guidance | https://chatgpt.com/share/6b3379a2-dcbc-83ec-bd3c-af6ad378b782 | https://chatgpt.com/share/6b337a1a-2be4-83ec-82c3-943206a76d33 |
+| `chatgpt/chatgpt-company-search.md` | Company Search – Code Review, Testing and Development Guidance | https://chatgpt.com/share/6b3379a2-dcbc-83ec-bd3c-af6ad378b782 | https://chatgpt.com/share/6b337a1a-2be4-83ec-82c3-943206a76d33 |
 
 ## 7. How original conversations are saved
 Complete, original and unedited project-related conversations are to be stored separately in the `claude/` and `chatgpt/` folders, as Markdown files. The transcripts have not been added yet.
