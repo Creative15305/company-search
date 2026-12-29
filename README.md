@@ -114,4 +114,4 @@ https://company-search-flame.vercel.app/?utm_source=chatgpt.com
 https://github.com/Creative15305/company-search?utm_source=chatgpt.com
 
 ## AI tools and their role
-Claude and ChatGPT were used during development. See [ai-chats/README.md](ai-chats.md) for what each contributed and what I did myself.
+Claude and ChatGPT were used during development. See [ai-chats/README.md](ai-chats/README.md) for what each contributed and what I did myself.
