@@ -1,6 +1,6 @@
 # company-search - Claude
 > Exported on 29/12/2026, 15:21:08 from Claude  
-> https://claude.ai/chat/69a8ffee-9ea2-3a79-bcaa-e2d28f67fc26
+> https://claude.ai/share/636ba3ae-d9eb-43a6-a650-694a5ffe17ad
 ---
 
 ## 👤 You
