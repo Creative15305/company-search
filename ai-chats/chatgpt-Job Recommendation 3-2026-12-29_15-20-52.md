@@ -1,7 +1,6 @@
 # Conversation with ChatGPT (raw export)
 > Exported on 29/12/2026, 15:20:50 from ChatGPT  
-> https://chatgpt.com/c/6b337aac-47c4-83ec-9cfc-029199f431db
-> Structured extraction could not find the messages: here is the text of the conversation as displayed.
+> https://chatgpt.com/share/6b3379a2-dcbc-83ec-bd3c-af6ad378b782
 
 ---
 Job Recommendation (3)
