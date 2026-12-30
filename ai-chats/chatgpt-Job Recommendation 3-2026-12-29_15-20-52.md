@@ -1,4 +1,4 @@
-# Conversation with ChatGPT (raw export)
+# Conversation with ChatGPT
 > Exported on 29/12/2026, 15:20:50 from ChatGPT  
 > https://chatgpt.com/share/6b3379a2-dcbc-83ec-bd3c-af6ad378b782
 
